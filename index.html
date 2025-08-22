@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Anand Abhiman Kamble – .NET Developer Portfolio</title>
+  <style>
+    :root{
+      --bg:#0b1220; --surface:#0e1729; --soft:#121c32; --text:#e5e9f0; --muted:#9aa6b2;
+      --brand:#7c3aed; --brand-2:#22d3ee; --ok:#10b981; --warn:#f59e0b; --danger:#ef4444;
+      --card:#0c1427; --border:rgba(255,255,255,.08); --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius:20px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%;scroll-behavior:smooth}
+    body{font-family: ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Helvetica,Arial;
+      background:
+        radial-gradient(1000px 600px at 100% -10%, #1f2937, transparent),
+        radial-gradient(800px 500px at -10% 10%, #0ea5e9, transparent),
+        var(--bg);
+      color:var(--text); line-height:1.5;
+    }
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;z-index:20;background:linear-gradient(180deg, rgba(11,18,32,.9), rgba(11,18,32,.65));backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+    .nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+    .brand{display:flex;align-items:center;gap:.7rem;font-weight:900;letter-spacing:.3px}
+    .brand svg{width:28px;height:28px}
+    .navlinks{display:flex;flex-wrap:wrap;gap:.5rem}
+    .chip{border:1px solid var(--border);background:rgba(255,255,255,.04);padding:.5rem .85rem;border-radius:999px;transition:background .2s,color .2s}
+    .chip:hover{background:rgba(255,255,255,.1)}
+    .chip.active{background:var(--brand);color:#fff}
+    .primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border:0}
+    .btn{appearance:none;border:1px solid var(--border);background:#0b122acc;color:#e5e9eb;cursor:pointer;padding:.7rem 1rem;border-radius:12px;font-weight:700;box-shadow:var(--shadow);transition:transform .2s}
+    .btn:hover{transform:translateY(-1px)}
+
+    main{padding:28px 0}
+    .panel{background:linear-gradient(180deg, #0c1427dd, #0c1427cc);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .grid{display:grid;gap:18px}
+
+    .hero{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+    .hero .left{order:1}
+    .hero .right{order:2;text-align:center}
+    .hero img{max-width:280px;width:100%;border-radius:50%;box-shadow:var(--shadow)}
+    @media(max-width:768px){
+      .hero{grid-template-columns:1fr;text-align:center}
+      .hero .left,.hero .right{grid-column:span 1}
+      .hero img{margin:0 auto}
+    }
+    .badge{display:inline-flex;align-items:center;gap:.5rem;padding:.35rem .6rem;border-radius:999px;background:rgba(124,58,237,.12);border:1px solid rgba(124,58,237,.4);color:#c4b5fd;font-size:.85rem}
+    .title{font-size:clamp(2rem,4vw,3.2rem);margin:.5rem 0 0;line-height:1.2}
+    .muted{color:var(--muted)}
+    .cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:16px;justify-content:center}
+
+    section{margin-top:40px}
+    h2{font-size:1.6rem;margin:0 0 .8rem;text-align:center}
+    .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+    .card{background:linear-gradient(180deg,#0b122a,#0b122acc);border:1px solid var(--border);border-radius:16px;overflow:hidden;transition:transform .2s}
+    .card:hover{transform:translateY(-3px)}
+    .card .body{padding:14px}
+
+    .timeline{display:grid;gap:14px}
+    .item{display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:flex-start}
+    @media(max-width:600px){.item{grid-template-columns:1fr}}
+    .when{color:#a5b4fc;font-weight:bold}
+
+    footer{margin:40px 0 10px;color:#8aa0b7;text-align:center}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+       <img src="me.jpg" alt="Profile photo" width="24" height="24" style="border-radius: 50%;" />
+
+  <!-- Name -->
+        <span>Anand Abhiman Kamble</span>
+      </div>
+      <nav class="navlinks">
+        <a class="chip" href="#about">About</a>
+        <a class="chip" href="#projects">Projects</a>
+        <a class="chip" href="#skills">Skills</a>
+        <a class="chip" href="#education">Education</a>
+        <a class="chip" href="#experience">Experience</a>
+        <a class="chip" href="#contact">Contact</a>
+        <a class="chip" href="https://github.com/anand6188" target="_blank">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="left">
+        <span class="badge">C# .NET Developer Fresher</span>
+        <h1 class="title">Hi, I'm Anand — a .NET Developer</h1>
+        <p class="muted">Motivated and detail-oriented C# .NET Developer Fresher with strong knowledge of OOP, hands-on experience in academic projects, and proficiency in C#, ASP.NET MVC/Core, SQL Server, and Entity Framework. Eager to contribute to real-world software development.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn" href="#contact">Contact Me</a>
+          <a class="chip" href="mailto:anandkamble6188@gmail.com">anandkamble6188@gmail.com</a>
+          <a class="chip" href="https://github.com/anand6188" target="_blank">GitHub</a>
+        </div>
+      </div>
+      <div class="right">
+        <img src="me.jpg" alt="Anand Abhimaan Kamble" />
+        <div class="panel" style="padding:16px;margin-top:16px">
+          <strong>Quick Info</strong>
+          <p>📞 +91 7378376934<br/>🔗 <a href="http://www.linkedin.com/in/anand-kamble-245b14305/" target="_blank">LinkedIn</a><br/>💻 <a href="https://github.com/anand6188" target="_blank">GitHub</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p style="text-align:center;max-width:800px;margin:0 auto">Motivated fresher with knowledge of C#, ASP.NET MVC/Core, SQL Server, and Entity Framework. Skilled in OOP principles, CRUD operations, API development, and front-end technologies like HTML, CSS, JavaScript, and React. Strong communicator, problem solver, and team player.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <div class="card"><div class="body"><h3>CRUD Application (ASP.NET MVC)</h3><p>Developed a dynamic web application with full Create, Read, Update, Delete functionality using ASP.NET MVC and Entity Framework. Implemented validation, LINQ queries, and optimized SQL queries.</p></div></div>
+        <div class="card"><div class="body"><h3>Web API Development & Integration</h3><p>Designed and developed RESTful APIs in ASP.NET Core with GET, POST, PUT, DELETE operations. Integrated APIs into MVC applications with Swagger and Postman testing.</p></div></div>
+        <div class="card"><div class="body"><h3>Pick and Place Machine (Academic Project)</h3><p>Industry-based project focusing on automation with integration of mechanical and software components.</p></div></div>
+        <div class="card"><div class="body"><h3>My GitHub Projects</h3><p>Check out my latest projects and contributions directly on <a href="https://github.com/anand6188" target="_blank">GitHub</a>. The section highlights my repositories and coding activity.</p></div></div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="cards">
+        <div class="card"><div class="body"><strong>Languages</strong><p class="muted">C#, HTML, CSS, JavaScript, React</p></div></div>
+        <div class="card"><div class="body"><strong>Frameworks</strong><p class="muted">ASP.NET MVC, ASP.NET Core, Entity Framework</p></div></div>
+        <div class="card"><div class="body"><strong>Database</strong><p class="muted">SQL Server</p></div></div>
+        <div class="card"><div class="body"><strong>Tools</strong><p class="muted">Visual Studio, SSMS, Swagger, Postman, Git, Docker, Azure</p></div></div>
+        <div class="card"><div class="body"><strong>Other Skills</strong><p class="muted">MS Office, Windows OS, Communication, Problem Solving, Time Management</p></div></div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="timeline">
+        <div class="item panel" style="padding:12px"><div class="when">2020 – 2024</div><div><strong>BE</strong> – PDEA College of Engineering, Hadapsar, Pune (7.34 CGPA)</div></div>
+        <div class="item panel" style="padding:12px"><div class="when">2018 – 2021</div><div><strong>Diploma</strong> – Institute of Technology, Hadapsar (84.36%)</div></div>
+        <div class="item panel" style="padding:12px"><div class="when">2019</div><div><strong>HSC (XII)</strong> – R.R. Shinde Jr. College, Hadapsar (51.54%)</div></div>
+        <div class="item panel" style="padding:12px"><div class="when">2017</div><div><strong>SSC (X)</strong> – Sadhana Vidyalaya, Hadapsar (70.40%)</div></div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience & Responsibilities</h2>
+      <div class="timeline">
+        <div class="item panel" style="padding:12px"><div class="when">2023</div><div><strong>MESA Event Management</strong><p class="muted">Volunteered as Head of Planning Committee for MESA event and other college activities.</p></div></div>
+        <div class="item panel" style="padding:12px"><div class="when">2022</div><div><strong>Vighnaharta Charitable Trust</strong><p class="muted">Acted as a major fundraiser and coordinated as a crowd manager in religious events.</p></div></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="panel" style="padding:16px;text-align:center">
+        <p>📞 +91 7378376934<br/>✉️ <a href="mailto:anandkamble6188@gmail.com">anandkamble6188@gmail.com</a><br/>🔗 <a href="http://www.linkedin.com/in/anand-kamble-245b14305/" target="_blank">LinkedIn Profile</a><br/>💻 <a href="https://github.com/anand6188" target="_blank">GitHub</a></p>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Anand Abhiman Kamble. Built with .NET passion.
+    </footer>
+  </main>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Highlight active nav link on scroll
+    const sections = document.querySelectorAll('section');
+    const navLinks = document.querySelectorAll('.navlinks a[href^="#"]');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 80;
+        if (pageYOffset >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === '#' + current) {
+          link.classList.add('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
